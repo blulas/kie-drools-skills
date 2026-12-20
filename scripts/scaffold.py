@@ -33,7 +33,7 @@ KIND_LABEL = {'fact-model': 'Fact model', 'rules': 'Rules (DRL)', 'decision-mode
 # Used when Maven Central cannot be reached (and for platform versions of releases checked against the Kogito BOMs)
 DEFAULT_KIE_VERSION = '10.2.0'
 KNOWN_PLATFORMS = {'10.2.0': {'quarkus': '3.27.2', 'spring-boot': '3.5.10'}}
-DEFAULT_ADAPTORS_VERSION = '0.1.0'
+DEFAULT_ADAPTORS_VERSION = '0.1.1'
 JUNIT_VERSION = '5.12.2'
 SLF4J_VERSION = '2.0.17'
 COMPILER_PLUGIN = '3.14.0'

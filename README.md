@@ -1,4 +1,4 @@
-# <img src="docs/images/rules-ninja.svg" alt="Rules Ninja" height="56" align="absmiddle">&nbsp;Rules Ninja KIE skills
+# <img src="docs/images/rules-ninja.svg" alt="Rules Ninja" height="56" align="absmiddle">&nbsp;Rules Ninja Agentic Skills for KIE Drools Projects
 
 <p align="center">
   <a href="https://kie.apache.org/"><img src="docs/images/kie.png" alt="KIE" height="44"></a>&nbsp;&nbsp;
@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| **Version** | <!-- version -->0.1.0<!-- /version --> |
+| **Version** | <!-- version -->0.1.1<!-- /version --> |
 | **Type** | Claude Code skills and plugin, plus the templates and scripts behind them |
 | **Runtime** | Generates embedded (plain Java), Kogito on Quarkus and Kogito on Spring Boot projects |
 | **Apache KIE** | 10.2.0 (the skills look up the latest release on Maven Central) |
